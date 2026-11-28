@@ -1,0 +1,28 @@
+---
+title: Images
+description: Some useful commands to edit images
+---
+
+### poppler-utils
+
+```bash
+sudo apt install poppler-utils -y
+```
+
+To convert a pdf's pages to images, use [this](https://askubuntu.com/questions/50170/how-to-convert-pdf-to-image) `poppler-utils` command:
+
+```bash
+pdftoppm input.pdf outputname -png
+```
+
+### imagemagick
+
+```bash
+sudo apt install imagemagick -y
+```
+
+To convert files to other files, use [this](https://stackoverflow.com/questions/15315770/how-to-convert-all-files-in-different-formats-in-given-folder-to-different-fil) and view the documentation for mogrify [here](https://imagemagick.org/mogrify/#gsc.tab=0).
+
+```bash
+mogrify -format png *.*
+```
