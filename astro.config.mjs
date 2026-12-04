@@ -43,7 +43,7 @@ export default defineConfig({
           },
           {
             label: 'Bash',
-            link: '/bash/bash',
+            link: '/bash/about',
             icon: 'translate',
             items: [ { autogenerate: { directory: "bash" } } ],
           },
