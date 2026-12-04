@@ -25,6 +25,11 @@ export default defineConfig({
       plugins: [
         starlightSidebarTopics([
           {
+            label: 'High Quality Backup',
+            link: 'https://highqualitybackup.com',
+            icon: 'right-arrow',
+          },
+          {
             label: 'Home',
             link: '/',
             icon: 'bars',
